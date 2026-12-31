@@ -665,10 +665,20 @@
   </div>
 
   <script>
-    const DIR_R1 = "media/r1/";
-    const DIR_R2 = "media/r2/";
-    const DIR_R3 = "media/r3/";
-    const DIR_FINAL = "media/final/";
+    const DIR_MUSIC_NON_RF = "r1/Музыка не РФ/";
+    const DIR_MOVIES = "r1/НГ фильмы по кадру/";
+    const DIR_DED = "r1/Откуда дед/";
+    const DIR_YEAR = "r1/Какой год/";
+
+    const DIR_R2_MEMES = "r2/Итоги мемов/";
+    const DIR_R2_TV = "r2/Телепередачи/";
+    const DIR_R2_SHLAKO = "r2/Шлакоблокунь/";
+
+    const DIR_R3_MUSIC = "r3/Новогодняя музыка РФ/";
+    const DIR_R3_TABLE = "r3/Новогодний стол/";
+    const DIR_R3_UTRENNIK = "r3/Утренник/";
+    const DIR_R3_YEAR = "r3/Чей год/";
+    const DIR_FINAL = "final/";
 
     function toMediaUrl(path) {
       if (!path) return "";
@@ -700,50 +710,50 @@
             id: 101,
             title: "Новогодняя музыка не РФ",
             questions: [
-              { value: 100, question: "Назовите название и исполнителя песни", audio: "happy_new_year.mp3", answerImage: "Abba.jpg", answer: "ABBA", noRisk: false },
-              { value: 200, question: "Назовите название этой песни", audio: DIR_R1 + "mobileringtone.online_jingle-bell-rock.mp3", answerImage: DIR_R1 + "BobbyHelmsJingleBellRock.png", answer: "Jingle Bell Rock", noRisk: false },
-              { value: 300, question: "Кто является исполнителем этой композиции?", audio: "1743779166740_18f51dd4fc-28240.mp3", answerImage: "Sinatra.jpg", answer: "Frank Sinatra", noRisk: false },
-              { value: 400, question: "Кто является исполнителем?", audio: DIR_R1 + "Wham! - Last Christmas (Single Version).mp3", answerImage: DIR_R1 + "images.jfif", answer: "Wham! — дуэт Джорджа Майкла и Эндрю Риджли", noRisk: false },
-              { value: 500, question: "В вас бросили снежком, получите утешительные 300 баллов", image: DIR_R1 + "Snowball GIF.gif", bonusPoints: 300, answer: "Утешительный снежок: +300 баллов", noRisk: true }
+              { value: 100, question: "Назовите название и исполнителя песни", audio: DIR_MUSIC_NON_RF + "happy_new_year.mp3", answerImage: DIR_MUSIC_NON_RF + "Abba.jpg", answer: "ABBA", noRisk: false },
+              { value: 200, question: "Назовите название этой песни", audio: DIR_MUSIC_NON_RF + "mobileringtone.online_jingle-bell-rock.mp3", answerImage: DIR_MUSIC_NON_RF + "BobbyHelmsJingleBellRock.png", answer: "Jingle Bell Rock", noRisk: false },
+              { value: 300, question: "Кто является исполнителем этой композиции?", audio: DIR_MUSIC_NON_RF + "1743779166740_18f51dd4fc-28240.mp3", answerImage: DIR_MUSIC_NON_RF + "Sinatra.jpg", answer: "Frank Sinatra", noRisk: false },
+              { value: 400, question: "Кто является исполнителем?", audio: DIR_MUSIC_NON_RF + "Wham! - Last Christmas (Single Version).mp3", answerImage: DIR_MUSIC_NON_RF + "images.jfif", answer: "Wham! — дуэт Джорджа Майкла и Эндрю Риджли", noRisk: false },
+              { value: 500, question: "В вас бросили снежком, получите утешительные 300 баллов", image: DIR_MUSIC_NON_RF + "Snowball GIF.gif", bonusPoints: 300, answer: "Утешительный снежок: +300 баллов", noRisk: true }
             ]
           },
           {
             id: 102,
             title: "Новогодние фильмы по кадру",
             questions: [
-              { value: 100, question: "", image: DIR_R1 + "Один Дома.png", answer: "Один дома", partBonusPoints: 50, noRisk: false },
-              { value: 200, question: "", image: DIR_R1 + "Ёлки.jpg", answer: "Ёлки", partBonusPoints: 50, noRisk: false },
-              { value: 300, question: "", image: DIR_R1 + "Поймай меня если сможешь.png", answer: "Поймай меня если сможешь", noRisk: false },
-              { value: 400, question: "", image: DIR_R1 + "Зеленая книга.png", answer: "Зеленая книга", noRisk: false },
-              { value: 500, question: "", image: DIR_R1 + "Почему он.png", answer: "Почему он?", noRisk: false }
+              { value: 100, question: "", image: DIR_MOVIES + "Один Дома.png", answer: "Один дома", partBonusPoints: 50, noRisk: false },
+              { value: 200, question: "", image: DIR_MOVIES + "Ёлки.jpg", answer: "Ёлки", partBonusPoints: 50, noRisk: false },
+              { value: 300, question: "", image: DIR_MOVIES + "Поймай меня если сможешь.png", answer: "Поймай меня если сможешь", noRisk: false },
+              { value: 400, question: "", image: DIR_MOVIES + "Зеленая книга.png", answer: "Зеленая книга", noRisk: false },
+              { value: 500, question: "", image: DIR_MOVIES + "Почему он.png", answer: "Почему он?", noRisk: false }
             ]
           },
           {
             id: 103,
             title: "Откуда дед",
             questions: [
-              { value: 100, question: "Страна этого Деда Мороза", image: DIR_R1 + "Мороз.jfif", answer: "Российский Дед Мороз — главный волшебник в новогодние праздники, который поздравляет русских детишек. Одет в цветную — голубую, синюю, красную или белую шубу, с длинной белой бородой и посохом с сосулькой в руке, на ноги надеты валенки. Ездит на тройке лошадей. Помогает дедушке его внучка — Снегурочка.", noRisk: false },
-              { value: 200, question: "Страна этого Деда Мороза", image: DIR_R1 + "Санта.jpg", answer: "Санта Клаус поздравляет ребятишек в США, Канаде, Британии. Традиционно одет в красную шапку с белым помпоном, куртку также красного цвета и шаровары. У него имеет борода и на носу очки. Обут в черные высокие сапоги. Основой образа стал Святой Николай Мирликийский", noRisk: false },
-              { value: 300, question: "Страна этого Деда Мороза", image: DIR_R1 + "Китай.png", answer: "Восточный китайский Новый год — это особенная культура. Вместо елок здесь украшают Деревья Света, а подарки детям приносит персонаж, которые носит сразу несколько имен: Шань Дань Лаожен, Шо Хин или Дун Че Лао Рен. Буквально эти имена переводятся как Дедушка Рождество", noRisk: false },
+              { value: 100, question: "Страна этого Деда Мороза", image: DIR_DED + "Мороз.jfif", answer: "Российский Дед Мороз — главный волшебник в новогодние праздники, который поздравляет русских детишек. Одет в цветную — голубую, синюю, красную или белую шубу, с длинной белой бородой и посохом с сосулькой в руке, на ноги надеты валенки. Ездит на тройке лошадей. Помогает дедушке его внучка — Снегурочка.", noRisk: false },
+              { value: 200, question: "Страна этого Деда Мороза", image: DIR_DED + "Санта.jpg", answer: "Санта Клаус поздравляет ребятишек в США, Канаде, Британии. Традиционно одет в красную шапку с белым помпоном, куртку также красного цвета и шаровары. У него имеет борода и на носу очки. Обут в черные высокие сапоги. Основой образа стал Святой Николай Мирликийский", noRisk: false },
+              { value: 300, question: "Страна этого Деда Мороза", image: DIR_DED + "Китай.png", answer: "Восточный китайский Новый год — это особенная культура. Вместо елок здесь украшают Деревья Света, а подарки детям приносит персонаж, которые носит сразу несколько имен: Шань Дань Лаожен, Шо Хин или Дун Че Лао Рен. Буквально эти имена переводятся как Дедушка Рождество", noRisk: false },
               {
                 value: 400, question: "Загадка от дедушки Мороза",
-                leftImage: DIR_R1 + "96aa19eb-3bd0-4a50-971b-28f24a9e8718.webp",
-                audio: DIR_R1 + "Дед-мороз-2026-12-20-16-59-Эта-рыба-мерзнет-часто,-Оттого-она-в-тепле,-В-яр.mp3",
-                answerAudio: DIR_R1 + "Дед-мороз-2026-12-20-17-02-Конечно-это-Селедка-под-шубой,-лови-подарочные-6.mp3",
+                leftImage: DIR_DED + "96aa19eb-3bd0-4a50-971b-28f24a9e8718.webp",
+                audio: DIR_DED + "Дед-мороз-2026-12-20-16-59-Эта-рыба-мерзнет-часто,-Оттого-она-в-тепле,-В-яр.mp3",
+                answerAudio: DIR_DED + "Дед-мороз-2026-12-20-17-02-Конечно-это-Селедка-под-шубой,-лови-подарочные-6.mp3",
                 answer: "", hideAnswerLabel: true, noRisk: false
               },
-              { value: 500, question: "Страна этого Деда Мороза", image: DIR_R1 + "Зюзя.png", answer: "Брата нашего Дедушки Мороза по-белорусски называют Дзед Мароз. Его имя — Зюзя. Волшебники очень похожи. Зюзя умеет напускать стужу своим дыханием и распространять иней через слова. Живет он в лесной усадьбе в Беловежской пуще. Происходит его имя от белорусского слова \"зюзець\", что означает мерзнуть.", noRisk: false }
+              { value: 500, question: "Страна этого Деда Мороза", image: DIR_DED + "Зюзя.png", answer: "Брата нашего Дедушки Мороза по-белорусски называют Дзед Мароз. Его имя — Зюзя. Волшебники очень похожи. Зюзя умеет напускать стужу своим дыханием и распространять иней через слова. Живет он в лесной усадьбе в Беловежской пуще. Происходит его имя от белорусского слова \"зюзець\", что означает мерзнуть.", noRisk: false }
             ]
           },
           {
             id: 104,
             title: "В каком году поздравление",
             questions: [
-              { value: 100, question: "Сначала в этот день Борис Ельцин поздравил с Новым годом жителей страны и заявил о своей отставке. А в полночь по телевидению выступил уже новый глава государства – исполняющий обязанности президента России Владимир Путин", image: DIR_R1 + "1999.png", answer: "1999 г.", noRisk: false },
-              { value: 200, question: "Первое новогоднее обращение Дмитрия Медведева в качестве президента России", image: DIR_R1 + "2008.jfif", answer: "2008 г.", noRisk: false },
-              { value: 300, question: "Президент России Владимир Путин впервые за много лет сменил фон своего новогоднего поздравления россиянам – он зачитал обращение с галереи храма Христа Спасителя.", image: DIR_R1 + "2014.jpg", answer: "2014 г.", noRisk: false },
-              { value: 400, question: "Новогоднее обращение стало самым продолжительным из всех подобных выступлений главы российского государства в XXI веке. «Встречая его ровно год назад, мы с вами, как и люди во всем мире, конечно же, думали, мечтали о добрых переменах. Тогда никто не мог представить, через какие испытания всем нам придется пройти»", image: DIR_R1 + "2020.jpg", answer: "2020 г.", noRisk: false },
-              { value: 500, question: "В своем обращении глава государства отметил, что страна столкнулась со сложными вызовами, связанными с пандемией коронавируса, однако она научилась жить в сложных условиях и противостоять возникшим угрозам", image: DIR_R1 + "2021.jpg", answer: "2021 г.", noRisk: false }
+              { value: 100, question: "Сначала в этот день Борис Ельцин поздравил с Новым годом жителей страны и заявил о своей отставке. А в полночь по телевидению выступил уже новый глава государства – исполняющий обязанности президента России Владимир Путин", image: DIR_YEAR + "1999.png", answer: "1999 г.", noRisk: false },
+              { value: 200, question: "Первое новогоднее обращение Дмитрия Медведева в качестве президента России", image: DIR_YEAR + "2008.jfif", answer: "2008 г.", noRisk: false },
+              { value: 300, question: "Президент России Владимир Путин впервые за много лет сменил фон своего новогоднего поздравления россиянам – он зачитал обращение с галереи храма Христа Спасителя.", image: DIR_YEAR + "2014.jpg", answer: "2014 г.", noRisk: false },
+              { value: 400, question: "Новогоднее обращение стало самым продолжительным из всех подобных выступлений главы российского государства в XXI веке. «Встречая его ровно год назад, мы с вами, как и люди во всем мире, конечно же, думали, мечтали о добрых переменах. Тогда никто не мог представить, через какие испытания всем нам придется пройти»", image: DIR_YEAR + "2020.jpg", answer: "2020 г.", noRisk: false },
+              { value: 500, question: "В своем обращении глава государства отметил, что страна столкнулась со сложными вызовами, связанными с пандемией коронавируса, однако она научилась жить в сложных условиях и противостоять возникшим угрозам", image: DIR_YEAR + "2021.jpg", answer: "2021 г.", noRisk: false }
             ]
           }
         ]
@@ -756,13 +766,13 @@
             id: 201,
             title: "Итоги мемов",
             questions: [
-              { value: 600, question: "Какой водоем попал в поле зрения небезызвестного исполнителя Шамана в 2026 году?", image: DIR_R2 + "Байкал.jpg", answer: "Озеро Байкал", noRisk: false },
-              { value: 700, question: "Назовите породу собаки в меме", video: DIR_R2 + "vkclips_20261220015009.mp4", answer: "Французский бульдог", noRisk: false },
-              { value: 800, question: "Что обозначает этот жест?", image: DIR_R2 + "67.gif", answer: "67 (сикс-севен)", noRisk: false },
-              { value: 900, question: "Как в шутку прозвали жанр подобных песен", audio: DIR_R2 + "imael_angel_bad_times_intro-mob4ik.com.mp3", answer: "Аэрогрильная музыка", noRisk: false },
+              { value: 600, question: "Какой водоем попал в поле зрения небезызвестного исполнителя Шамана в 2026 году?", image: DIR_R2_MEMES + "Байкал.jpg", answer: "Озеро Байкал", noRisk: false },
+              { value: 700, question: "Назовите породу собаки в меме", video: DIR_R2_MEMES + "vkclips_20261220015009.mp4", answer: "Французский бульдог", noRisk: false },
+              { value: 800, question: "Что обозначает этот жест?", image: DIR_R2_MEMES + "67.gif", answer: "67 (сикс-севен)", noRisk: false },
+              { value: 900, question: "Как в шутку прозвали жанр подобных песен", audio: DIR_R2_MEMES + "imael_angel_bad_times_intro-mob4ik.com.mp3", answer: "Аэрогрильная музыка", noRisk: false },
               {
                 value: 1000, question: "Что связывает этих персонажей?",
-                images: [DIR_R2 + "Колобок.jfif", DIR_R2 + "ЧП.jfif"],
+                images: [DIR_R2_MEMES + "Колобок.jfif", DIR_R2_MEMES + "ЧП.jfif"],
                 answer: "Россияне назвали Колобка главным мемом года. За лето сказочный герой успел взбесить фанатов Marvel, стать объектом насмешек в соцсетях, а фильм с его участием получить рейтинг 1,1 из 10 на «Кинопоиске». В августе дистрибьютор «Атмосфера кино» и Ассоциация владельцев кинотеатров призвали отложить показы «Человека-паука: Новый день» до 20 августа, чтобы освободить место для «Колобка».",
                 noRisk: false
               }
@@ -772,11 +782,11 @@
             id: 202,
             title: "Телепередача по новогоднему выпуску",
             questions: [
-              { value: 600, question: "", image: DIR_R2 + "Поле чудес.jpg", answer: "Поле чудес", noRisk: false },
-              { value: 700, question: "", image: DIR_R2 + "Уральские пельмени.jpg", answer: "Уральские пельмени", noRisk: false },
-              { value: 800, question: "", image: DIR_R2 + "Камеди клаб.jpg", answer: "Comedy Club", noRisk: false },
-              { value: 900, question: "", image: DIR_R2 + "ЧГК.png", answer: "Что? Где? Когда?", noRisk: false },
-              { value: 1000, question: "", image: DIR_R2 + "Голубой Ургант 2018.png", answer: "Голубой Ургант", noRisk: false }
+              { value: 600, question: "", image: DIR_R2_TV + "Поле чудес.jpg", answer: "Поле чудес", noRisk: false },
+              { value: 700, question: "", image: DIR_R2_TV + "Уральские пельмени.jpg", answer: "Уральские пельмени", noRisk: false },
+              { value: 800, question: "", image: DIR_R2_TV + "Камеди клаб.jpg", answer: "Comedy Club", noRisk: false },
+              { value: 900, question: "", image: DIR_R2_TV + "ЧГК.png", answer: "Что? Где? Когда?", noRisk: false },
+              { value: 1000, question: "", image: DIR_R2_TV + "Голубой Ургант 2018.png", answer: "Голубой Ургант", noRisk: false }
             ]
           },
           {
@@ -794,11 +804,11 @@
             id: 204,
             title: "Шлакоблокунь",
             questions: [
-              { value: 600, question: "", image: DIR_R2 + "Тигриб.png", answer: "Тигриб", noRisk: false },
-              { value: 700, question: "", image: DIR_R2 + "Лисалат.png", answer: "Лисалат", noRisk: false },
-              { value: 800, question: "", image: DIR_R2 + "Соваленок.png", answer: "Соваленок", noRisk: false },
-              { value: 900, question: "", image: DIR_R2 + "Оселка.png", answer: "Оселка", noRisk: false },
-              { value: 1000, question: "", image: DIR_R2 + "Снегирьлянда.png", answer: "Снегирьлянда", noRisk: false }
+              { value: 600, question: "", image: DIR_R2_SHLAKO + "Тигриб.png", answer: "Тигриб", noRisk: false },
+              { value: 700, question: "", image: DIR_R2_SHLAKO + "Лисалат.png", answer: "Лисалат", noRisk: false },
+              { value: 800, question: "", image: DIR_R2_SHLAKO + "Соваленок.png", answer: "Соваленок", noRisk: false },
+              { value: 900, question: "", image: DIR_R2_SHLAKO + "Оселка.png", answer: "Оселка", noRisk: false },
+              { value: 1000, question: "", image: DIR_R2_SHLAKO + "Снегирьлянда.png", answer: "Снегирьлянда", noRisk: false }
             ]
           }
         ]
@@ -811,44 +821,44 @@
             id: 301,
             title: "Новогодняя музыка РФ",
             questions: [
-              { value: 1100, question: "Название и исполнитель", audio: DIR_R3 + "006. Андрей Губин - Зима-холода.mp3", answerImage: DIR_R3 + "20240927025423-3ce97428.jpg", answer: "Андрей Губин \"Зима-холода\"", noRisk: false },
-              { value: 1200, question: "Название и исполнитель", audio: DIR_R3 + "008. Глюкоза - А снег идет.mp3", answerImage: DIR_R3 + "GluyK.jpg", answer: "Глюкоза \"Снег идет\"", noRisk: false },
-              { value: 1300, question: "Название и исполнитель", audio: DIR_R3 + "009. Руки Вверх - С новым годом!.mp3", answerImage: DIR_R3 + "tC6-5YO1b7xbip4URQH4FD55Ujd1POpw-Xkmpiw8lBHctVdmBihpW03JTN4G9hf44LZIPDsKAECg9fhXhDC1aiYx.jpg", answer: "Руки Вверх \"С новым годом!\"", noRisk: false },
-              { value: 1400, question: "Название и исполнитель", audio: DIR_R3 + "020. Нина Бродская - Звенит Январская Вьюга.mp3", answerImage: DIR_R3 + "images (1).jfif", answer: "Нина Бродская \"Звенит Январская Вьюга\"", noRisk: false },
-              { value: 1500, question: "Название и исполнитель", audio: DIR_R3 + "027. Моя Мишель - Зима в Сердце.mp3", answerImage: DIR_R3 + "1920x.jfif", answer: "Моя Мишель \"Зима в Сердце\"", noRisk: false }
+              { value: 1100, question: "Название и исполнитель", audio: DIR_R3_MUSIC + "006. Андрей Губин - Зима-холода.mp3", answerImage: DIR_R3_MUSIC + "20240927025423-3ce97428.jpg", answer: "Андрей Губин \"Зима-холода\"", noRisk: false },
+              { value: 1200, question: "Название и исполнитель", audio: DIR_R3_MUSIC + "008. Глюкоза - А снег идет.mp3", answerImage: DIR_R3_MUSIC + "GluyK.jpg", answer: "Глюкоза \"Снег идет\"", noRisk: false },
+              { value: 1300, question: "Название и исполнитель", audio: DIR_R3_MUSIC + "009. Руки Вверх - С новым годом!.mp3", answerImage: DIR_R3_MUSIC + "tC6-5YO1b7xbip4URQH4FD55Ujd1POpw-Xkmpiw8lBHctVdmBihpW03JTN4G9hf44LZIPDsKAECg9fhXhDC1aiYx.jpg", answer: "Руки Вверх \"С новым годом!\"", noRisk: false },
+              { value: 1400, question: "Название и исполнитель", audio: DIR_R3_MUSIC + "020. Нина Бродская - Звенит Январская Вьюга.mp3", answerImage: DIR_R3_MUSIC + "images (1).jfif", answer: "Нина Бродская \"Звенит Январская Вьюга\"", noRisk: false },
+              { value: 1500, question: "Название и исполнитель", audio: DIR_R3_MUSIC + "027. Моя Мишель - Зима в Сердце.mp3", answerImage: DIR_R3_MUSIC + "1920x.jfif", answer: "Моя Мишель \"Зима в Сердце\"", noRisk: false }
             ]
           },
           {
             id: 302,
             title: "Новогодний стол",
             questions: [
-              { value: 1100, question: "Угадать название блюда", image: DIR_R3 + "sddefault.jpg", answer: "Пюресята", noRisk: false },
-              { value: 1200, question: "Угадать название блюда", image: DIR_R3 + "Яйесята.jpg", answer: "Яйцесята", noRisk: false },
-              { value: 1300, question: "Угадать название блюда", image: DIR_R3 + "Свиноливье.jpg", answer: "Свиноливье", noRisk: false },
-              { value: 1400, question: "Угадать название блюда", image: DIR_R3 + "Сыровечки.jpg", answer: "Сыровечки", noRisk: false },
-              { value: 1500, question: "Угадать название блюда", image: DIR_R3 + "Чипсиёлка.jpg", answer: "Чипсиёлка", noRisk: false }
+              { value: 1100, question: "Угадать название блюда", image: DIR_R3_TABLE + "sddefault.jpg", answer: "Пюресята", noRisk: false },
+              { value: 1200, question: "Угадать название блюда", image: DIR_R3_TABLE + "Яйесята.jpg", answer: "Яйцесята", noRisk: false },
+              { value: 1300, question: "Угадать название блюда", image: DIR_R3_TABLE + "Свиноливье.jpg", answer: "Свиноливье", noRisk: false },
+              { value: 1400, question: "Угадать название блюда", image: DIR_R3_TABLE + "Сыровечки.jpg", answer: "Сыровечки", noRisk: false },
+              { value: 1500, question: "Угадать название блюда", image: DIR_R3_TABLE + "Чипсиёлка.jpg", answer: "Чипсиёлка", noRisk: false }
             ]
           },
           {
             id: 303,
             title: "Утренник",
             questions: [
-              { value: 1100, question: "Угадать костюм кого", image: DIR_R3 + "Gemini_Generated_Image_c792c104c6bcc9df.jpeg", answer: "Лисичка", noRisk: false },
-              { value: 1200, question: "Угадать костюм кого", image: DIR_R3 + "Gemini_Generated_Image_d4aa64011b806708.jpeg", answer: "Зайчик", noRisk: false },
-              { value: 1300, question: "Угадать костюм кого", image: DIR_R3 + "Gemini_Generated_Image_db104077c345c525.jpeg", answer: "Волк", noRisk: false },
-              { value: 1400, question: "Угадать костюм кого", image: DIR_R3 + "Gemini_Generated_Image_319125813e0ca7db.jpeg", answer: "Гриб", noRisk: false },
-              { value: 1500, question: "Угадать костюм кого", image: DIR_R3 + "Gemini_Generated_Image_f26eef11f9b1c544.jpeg", answer: "База - снежинка", noRisk: false }
+              { value: 1100, question: "Угадать костюм кого", image: DIR_R3_UTRENNIK + "Gemini_Generated_Image_c792c104c6bcc9df.jpeg", answer: "Лисичка", noRisk: false },
+              { value: 1200, question: "Угадать костюм кого", image: DIR_R3_UTRENNIK + "Gemini_Generated_Image_d4aa64011b806708.jpeg", answer: "Зайчик", noRisk: false },
+              { value: 1300, question: "Угадать костюм кого", image: DIR_R3_UTRENNIK + "Gemini_Generated_Image_db104077c345c525.jpeg", answer: "Волк", noRisk: false },
+              { value: 1400, question: "Угадать костюм кого", image: DIR_R3_UTRENNIK + "Gemini_Generated_Image_319125813e0ca7db.jpeg", answer: "Гриб", noRisk: false },
+              { value: 1500, question: "Угадать костюм кого", image: DIR_R3_UTRENNIK + "Gemini_Generated_Image_f26eef11f9b1c544.jpeg", answer: "База - снежинка", noRisk: false }
             ]
           },
           {
             id: 304,
             title: "Чей год",
             questions: [
-              { value: 1100, question: "1968 г", answerImage: DIR_R3 + "Жёлтой Земляной Обезьяны.jpg", answer: "Обезьяна", noRisk: false },
-              { value: 1200, question: "1959 г", answerImage: DIR_R3 + "Жёлтой Земляной Свиньи.jpg", answer: "Свинья", noRisk: false },
-              { value: 1300, question: "1997 г", answerImage: DIR_R3 + "Огненного Быка.png", answer: "Бык", noRisk: false },
-              { value: 1400, question: "1999 г", answerImage: DIR_R3 + "год Жёлтого Земляного Кролика.png", answer: "Кролик", noRisk: false },
-              { value: 1500, question: "2038 г", answerImage: DIR_R3 + "Жёлтой Земляной Лошади.jfif", answer: "Лошадь", noRisk: false }
+              { value: 1100, question: "1968 г", answerImage: DIR_R3_YEAR + "Жёлтой Земляной Обезьяны.jpg", answer: "Обезьяна", noRisk: false },
+              { value: 1200, question: "1959 г", answerImage: DIR_R3_YEAR + "Жёлтой Земляной Свиньи.jpg", answer: "Свинья", noRisk: false },
+              { value: 1300, question: "1997 г", answerImage: DIR_R3_YEAR + "Огненного Быка.png", answer: "Бык", noRisk: false },
+              { value: 1400, question: "1999 г", answerImage: DIR_R3_YEAR + "год Жёлтого Земляного Кролика.png", answer: "Кролик", noRisk: false },
+              { value: 1500, question: "2038 г", answerImage: DIR_R3_YEAR + "Жёлтой Земляной Лошади.jfif", answer: "Лошадь", noRisk: false }
             ]
           }
         ]
@@ -1348,7 +1358,7 @@
 
     function startFinalRound() {
       showScreen('final-screen');
-      startFireworks(true);
+      stopFireworks();
       document.getElementById('final-category-title').textContent = FINAL_DATA.category;
       document.getElementById('final-question-phase').style.display = 'block';
       document.getElementById('final-entries-phase').style.display = 'none';
